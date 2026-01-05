@@ -1,0 +1,84 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,1,0,1,0,0,2,0030,0030,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00292A26,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:24.21,0:00:28.17,River,SIGN,0000,0000,0000,,River
+Dialogue: 0,0:01:53.50,0:02:07.18,Poetry,SIGN,0000,0000,0000,,{\fad(400,2000)\pos(610,170)}On this day,
+Dialogue: 0,0:01:55.96,0:02:07.18,Poetry,SIGN,0000,0000,0000,,{\fad(400,2000)\pos(610,220)}a certain great author
+Dialogue: 0,0:01:58.47,0:02:07.18,Poetry,SIGN,0000,0000,0000,,{\fad(400,2000)\pos(610,270)}and his lover
+Dialogue: 0,0:02:00.97,0:02:07.18,Poetry,SIGN,0000,0000,0000,,{\fad(400,2000)}left this world.
+Dialogue: 0,0:04:43.47,0:04:44.43,Generic,SIGN,0000,0000,0000,,{\pos(329,12)}For Commercial Use\N Calmotin    Sedative
+Dialogue: 0,0:04:49.02,0:04:52.02,Show Title,ANNETTE,0000,0000,0000,,[ No Longer Allowed in {\c&H0000F3&}Another{\c&H000000&} World ]
+Dialogue: 0,0:06:06.67,0:06:10.51,Generic,SIGN,0000,0000,0000,,{\fs30\c&H871F30&\move(514,113,672,113,3533,3825)}Unhappy
+Dialogue: 0,0:06:10.39,0:06:10.43,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,98,56)}Pickup / Drop-off
+Dialogue: 0,0:06:10.43,0:06:10.47,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,136,60)}Pickup / Drop-off
+Dialogue: 0,0:06:10.47,0:06:10.52,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,173,51)}Pickup / Drop-off
+Dialogue: 0,0:06:10.52,0:06:10.56,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,211,48)}Pickup / Drop-off
+Dialogue: 0,0:06:10.56,0:06:10.60,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,245,48)}Pickup / Drop-off
+Dialogue: 0,0:06:10.60,0:06:13.48,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)}Pickup / Drop-off
+Dialogue: 0,0:06:11.89,0:06:13.56,Poetry,SIGN,0000,0000,0000,,{\an2\fs20\c&H260F5C&\move(537,95,537,8,1566,1649)}I've\Nbeen\Nstruck!!
+Dialogue: 0,0:06:13.64,0:06:16.35,Black-Standard,SIGN,0000,0000,0000,,{\an7\fs12\frz9\pos(29,96)}You're         so\N\Nstro-           ng,\N\Nhero!
+Dialogue: 0,0:06:13.69,0:06:16.14,Black-Standard,SIGN,0000,0000,0000,,{\pos(556,37)}I love you!
+Dialogue: 0,0:06:13.69,0:06:16.35,Generic,SIGN,0000,0000,0000,,{\pos(225,70)\c&H4140D4&}Happy
+Dialogue: 0,0:07:34.72,0:07:36.22,Menu-7-words-red,SIGN,0000,0000,0000,,{\fad(750,1)\an2\fs35\bord4\3c&H150A03&\pos(321,190)}Poison (Calmotin)
+Dialogue: 0,0:07:37.94,0:07:42.39,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1)\pos(50,30)}m 0 0 l 105 0 105 130 0 130
+Dialogue: 1,0:07:37.94,0:07:42.39,Menu-7-words-red,SIGN,0000,0000,0000,,{\pos(55,33)\fs10}Sensei\NProfession: Adventurer\NSex: Male\N\N\N{\fs14}LV          1\NHP          1\NMP          0\N\N{\fs10}Poison\N(Calmotin)
+Dialogue: 0,0:07:57.62,0:08:03.62,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1)\an8\pos(550,30)\c&H120805&}m 0 0 l 100 0 100 200 0 200
+Dialogue: 0,0:07:57.62,0:08:03.62,Menu-7-words-red,SIGN,0000,0000,0000,,{\pos(508,31)}Equipment\N{\fs11}Cigarettes\NMatches\NSedative\NFountain Pen\NNotebook\N{\fs14}Spells\N{\fs11}None\N{\fs14}Skills\N{\fs11}None\N{\fs14}Stats\N{\fs11}Attack: 1\NDefense: 1\NSpeed: 1\NMagic: 1
+Dialogue: 0,0:10:17.80,0:10:23.22,Generic,SIGN,0000,0000,0000,,{\fad(1500,1)\pos(455,20)\c&H4DF1F4&\3c&H2656CE&\3a&H00&\1a&H00&}Pretentious!!
+Dialogue: 0,0:10:28.23,0:10:31.61,Generic,SIGN,0000,0000,0000,,{\fad(1500,1)\c&H4DF1F4&\3c&H2656CE&\3a&H00&\1a&H00&\pos(162,29)}Arrogant!!
+Dialogue: 0,0:11:52.39,0:11:56.28,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:11:52.90,0:11:56.28,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}I Must Commit\NDouble-Suicide!
+Dialogue: 0,0:11:56.28,0:11:57.11,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}I Must Commit\NDouble-Suicide!
+Dialogue: 0,0:11:56.28,0:11:57.15,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:11:57.11,0:11:57.15,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 331 199 331 214 348 222 362 208 367 196 411 198 416 244 289 246)}I Must Commit\NDouble-Suicide!
+Dialogue: 0,0:11:57.15,0:11:57.19,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:11:57.15,0:11:57.19,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 316 196 321 229 362 239 376 212 367 196 411 198 416 244 289 246)}I Must Commit\NDouble-Suicide!
+Dialogue: 0,0:11:57.20,0:11:57.24,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:11:57.24,0:11:57.32,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:11:57.32,0:11:57.36,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:12:54.50,0:12:56.83,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1)\pos(24,200)}m 0 0 l 192 0 192 24 0 24
+Dialogue: 1,0:12:54.50,0:12:56.83,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(50,204)}Death Tree has appeared.
+
+ 

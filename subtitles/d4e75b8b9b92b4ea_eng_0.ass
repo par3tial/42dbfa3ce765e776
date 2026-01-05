@@ -1,0 +1,340 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,1,0,1,0,0,2,0030,0030,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00292A26,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:24.21,0:00:28.17,River,SIGN,0000,0000,0000,,River
+Dialogue: 0,0:00:57.65,0:00:59.59,Default,SENSEI,0000,0000,0000,,Look at those rapids.
+Dialogue: 0,0:01:01.23,0:01:04.31,Default,SENSEI,0000,0000,0000,,It's a real man-eating river.
+Dialogue: 0,0:01:06.82,0:01:10.32,Default,SACCHAN,0000,0000,0000,,Let us go together, Sensei.
+Dialogue: 0,0:01:13.10,0:01:14.14,Default,SENSEI,0000,0000,0000,,Yeah.
+Dialogue: 0,0:01:24.95,0:01:26.40,Default,SENSEI,0000,0000,0000,,Sacchan.
+Dialogue: 0,0:01:27.44,0:01:28.28,Default,SACCHAN,0000,0000,0000,,Yes?
+Dialogue: 0,0:01:30.36,0:01:33.93,Default,SENSEI,0000,0000,0000,,Now we'll be together forever.
+Dialogue: 0,0:01:38.98,0:01:40.05,Default,SENSEI,0000,0000,0000,,Oh?
+Dialogue: 0,0:01:53.50,0:02:07.18,Poetry,SIGN,0000,0000,0000,,{\fad(400,2000)\pos(610,170)}On this day,
+Dialogue: 0,0:01:55.96,0:02:07.18,Poetry,SIGN,0000,0000,0000,,{\fad(400,2000)\pos(610,220)}a certain great author
+Dialogue: 0,0:01:58.47,0:02:07.18,Poetry,SIGN,0000,0000,0000,,{\fad(400,2000)\pos(610,270)}and his lover
+Dialogue: 0,0:02:00.97,0:02:07.18,Poetry,SIGN,0000,0000,0000,,{\fad(400,2000)}left this world.
+Dialogue: 0,0:02:51.20,0:02:56.50,Default,SENSEI,0000,0000,0000,,I see. So this is the world \Nwe go to after we die.
+Dialogue: 0,0:02:56.95,0:03:00.95,Default,SENSEI,0000,0000,0000,,It's a rather Western-styled \Nplace, isn't it?
+Dialogue: 0,0:03:02.21,0:03:05.14,Default,ANNETTE,0000,0000,0000,,This is not the world after death.
+Dialogue: 0,0:03:07.39,0:03:09.87,Default,ANNETTE,0000,0000,0000,,Welcome, adventurer.
+Dialogue: 0,0:03:12.92,0:03:15.55,Default,SENSEI,0000,0000,0000,,And you are?
+Dialogue: 0,0:03:16.86,0:03:20.50,Default,ANNETTE,0000,0000,0000,,I guide those who descend upon this world.
+Dialogue: 0,0:03:20.50,0:03:22.29,Default,ANNETTE,0000,0000,0000,,My name is Annette.
+Dialogue: 0,0:03:28.56,0:03:31.42,Default,ANNETTE,0000,0000,0000,,Behold, adventurer.
+Dialogue: 0,0:03:31.80,0:03:35.91,Default,ANNETTE,0000,0000,0000,,This is a different world \Nfrom the one you came from.
+Dialogue: 0,0:03:35.91,0:03:39.16,Default,ANNETTE,0000,0000,0000,,You were chosen and transported here…
+Dialogue: 0,0:03:43.97,0:03:48.44,Default,ANNETTE,0000,0000,0000,,to this land enclosed in \Ndarkness, Zauberberg...
+Dialogue: 0,0:03:57.53,0:04:02.46,Default,ANNETTE,0000,0000,0000,,so that you could be a hero who \Nbrings light to this world!
+Dialogue: 0,0:04:03.99,0:04:07.52,Default,SENSEI,0000,0000,0000,,Another world? Transported?
+Dialogue: 0,0:04:07.52,0:04:08.53,Default,ANNETTE,0000,0000,0000,,Yes.
+Dialogue: 0,0:04:09.52,0:04:14.40,Default,SENSEI,0000,0000,0000,,In other words, after failing \Nto commit double-suicide,
+Dialogue: 0,0:04:14.40,0:04:17.98,Default,SENSEI,0000,0000,0000,,I was brought to this strange world?
+Dialogue: 0,0:04:18.35,0:04:20.62,Default,ANNETTE,0000,0000,0000,,It sounds like you understand.
+Dialogue: 0,0:04:25.66,0:04:28.38,Default,SENSEI,0000,0000,0000,,Mine has been a life of much shame.
+Dialogue: 0,0:04:34.37,0:04:36.63,Default,ANNETTE,0000,0000,0000,,Listen to me, adventurer.
+Dialogue: 0,0:04:36.98,0:04:40.09,Default,ANNETTE,0000,0000,0000,,You have been given a mission. It is…
+Dialogue: 0,0:04:43.47,0:04:44.43,Generic,SIGN,0000,0000,0000,,{\pos(329,12)}For Commercial Use\N Calmotin    Sedative
+Dialogue: 0,0:04:45.37,0:04:49.00,Default,ANNETTE,0000,0000,0000,,What?!
+Dialogue: 0,0:04:49.02,0:04:52.02,Show Title,ANNETTE,0000,0000,0000,,[ No Longer Allowed in {\c&H0000F3&}Another{\c&H000000&} World ]
+Dialogue: 0,0:04:52.58,0:04:54.59,Default,ANNETTE,0000,0000,0000,,P-Purifying light!
+Dialogue: 0,0:04:54.59,0:04:55.81,Default,ANNETTE,0000,0000,0000,,Detoxify!
+Dialogue: 0,0:05:03.51,0:05:07.45,Default,SENSEI,0000,0000,0000,,You don't need to do that, you know.
+Dialogue: 0,0:05:07.45,0:05:10.16,Default,SENSEI,0000,0000,0000,,You're bothering me. Stop that.
+Dialogue: 0,0:05:10.16,0:05:12.66,Default,ANNETTE,0000,0000,0000,,What are you doing?!
+Dialogue: 0,0:05:13.71,0:05:15.56,Default,ANNETTE,0000,0000,0000,,Stand, adventurer.
+Dialogue: 0,0:05:15.56,0:05:20.54,Default,ANNETTE,0000,0000,0000,,You will become a hero and fulfill your \Ngreat mission of saving this world.
+Dialogue: 0,0:05:22.44,0:05:25.80,Default,SENSEI,0000,0000,0000,,Mission? I don't care about any mission.
+Dialogue: 0,0:05:26.59,0:05:29.94,Default,SENSEI,0000,0000,0000,,I'm just looking for a place to die.
+Dialogue: 0,0:05:31.24,0:05:32.89,Default,ANNETTE,0000,0000,0000,,Stop eating those!
+Dialogue: 0,0:05:32.89,0:05:35.31,Default,ANNETTE,0000,0000,0000,,Why would you do that?
+Dialogue: 0,0:05:35.31,0:05:38.35,Default,ANNETTE,0000,0000,0000,,You were chosen by this world.
+Dialogue: 0,0:05:39.62,0:05:41.32,Default,SENSEI,0000,0000,0000,,Chosen?
+Dialogue: 0,0:05:44.66,0:05:47.30,Default,SENSEI,0000,0000,0000,,Who asked to be chosen?
+Dialogue: 0,0:05:47.30,0:05:48.02,Default,ANNETTE,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:48.02,0:05:51.36,Default,ANNETTE,0000,0000,0000,,W-Were you not visited by a truck?
+Dialogue: 0,0:05:52.68,0:05:54.11,Default,SENSEI,0000,0000,0000,,A truck?
+Dialogue: 0,0:05:56.23,0:05:58.87,Default,SENSEI,0000,0000,0000,,Come to think of it, there was one.
+Dialogue: 0,0:06:00.35,0:06:06.54,Default,ANNETTE,0000,0000,0000,,That truck was the Other World Selection \NTruck, the one that brought you here.
+Dialogue: 0,0:06:06.67,0:06:10.51,Generic,SIGN,0000,0000,0000,,{\fs30\c&H871F30&\move(514,113,672,113,3533,3825)}Unhappy
+Dialogue: 0,0:06:06.93,0:06:11.66,Default,ANNETTE,0000,0000,0000,,Among the many people in your \Nold world living unhappy lives,
+Dialogue: 0,0:06:10.39,0:06:10.43,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,98,56)}Pickup / Drop-off
+Dialogue: 0,0:06:10.43,0:06:10.47,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,136,60)}Pickup / Drop-off
+Dialogue: 0,0:06:10.47,0:06:10.52,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,173,51)}Pickup / Drop-off
+Dialogue: 0,0:06:10.52,0:06:10.56,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,211,48)}Pickup / Drop-off
+Dialogue: 0,0:06:10.56,0:06:10.60,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)\clip(50,4,245,48)}Pickup / Drop-off
+Dialogue: 0,0:06:10.60,0:06:13.48,Generic,SIGN,0000,0000,0000,,{\bord\c&H638227&\pos(149,6)}Pickup / Drop-off
+Dialogue: 0,0:06:11.66,0:06:17.16,Default,ANNETTE,0000,0000,0000,,only those struck by the truck get \Nto redo their lives in this world.
+Dialogue: 0,0:06:11.89,0:06:13.56,Poetry,SIGN,0000,0000,0000,,{\an2\fs20\c&H260F5C&\move(537,95,537,8,1566,1649)}I've\Nbeen\Nstruck!!
+Dialogue: 0,0:06:13.64,0:06:16.35,Black-Standard,SIGN,0000,0000,0000,,{\an7\fs12\frz9\pos(29,96)}You're         so\N\Nstro-           ng,\N\Nhero!
+Dialogue: 0,0:06:13.69,0:06:16.14,Black-Standard,SIGN,0000,0000,0000,,{\pos(556,37)}I love you!
+Dialogue: 0,0:06:13.69,0:06:16.35,Generic,SIGN,0000,0000,0000,,{\pos(225,70)\c&H4140D4&}Happy
+Dialogue: 0,0:06:17.16,0:06:20.53,Default,ANNETTE,0000,0000,0000,,That is the World Transfer \NService we provide.
+Dialogue: 0,0:06:20.95,0:06:26.68,Default,ANNETTE,0000,0000,0000,,If the truck came for you, that proves \Nyou were unhappy in your old world.
+Dialogue: 0,0:06:27.01,0:06:32.69,Default,ANNETTE,0000,0000,0000,,But you were granted the chance to abandon \Nyour previous life and come to this world.
+Dialogue: 0,0:06:33.32,0:06:35.11,Default,ANNETTE,0000,0000,0000,,Congratulations!
+Dialogue: 0,0:06:39.26,0:06:41.91,Default,SENSEI,0000,0000,0000,,Now you've done it.
+Dialogue: 0,0:06:44.82,0:06:45.72,Default,ANNETTE,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:46.60,0:06:55.63,Default,SENSEI,0000,0000,0000,,That truck interfered with what was to be the \Nhappiest moment of my life, my double-suicide.
+Dialogue: 0,0:06:55.63,0:06:56.58,Default,ANNETTE,0000,0000,0000,,Wha—
+Dialogue: 0,0:06:59.74,0:07:06.08,Default,SENSEI,0000,0000,0000,,Who are you to decide if \Nsomeone is unhappy or not?
+Dialogue: 0,0:07:08.48,0:07:10.47,Italics,ANNETTE/ID,0000,0000,0000,,I can hardly believe my ears.
+Dialogue: 0,0:07:10.47,0:07:15.66,Italics,ANNETTE/ID,0000,0000,0000,,He was saved from a life so unhappy \Nthat he chose to commit suicide.
+Dialogue: 0,0:07:18.16,0:07:19.50,Italics,ANNETTE/ID,0000,0000,0000,,It matters not.
+Dialogue: 0,0:07:19.82,0:07:25.49,Italics,ANNETTE/ID,0000,0000,0000,,No matter what this human says, he'll \Nchange his mind once he sees his stats.
+Dialogue: 0,0:07:26.40,0:07:29.79,Italics,ANNETTE/ID,0000,0000,0000,,Without exception, every \Nhuman brought to this world
+Dialogue: 0,0:07:29.79,0:07:33.96,Italics,ANNETTE/ID,0000,0000,0000,,is granted the ability to \Nwield superhuman powers.
+Dialogue: 0,0:07:34.72,0:07:36.22,Menu-7-words-red,SIGN,0000,0000,0000,,{\fad(750,1)\an2\fs35\bord4\3c&H150A03&\pos(321,190)}Poison (Calmotin)
+Dialogue: 0,0:07:36.21,0:07:37.94,Italics,ANNETTE/ID,0000,0000,0000,,What? He's so weak!
+Dialogue: 0,0:07:37.94,0:07:39.47,Italics,ANNETTE/ID,0000,0000,0000,,One hit point?!
+Dialogue: 0,0:07:37.94,0:07:42.39,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1)\pos(50,30)}m 0 0 l 105 0 105 130 0 130
+Dialogue: 1,0:07:37.94,0:07:42.39,Menu-7-words-red,SIGN,0000,0000,0000,,{\pos(55,33)\fs10}Sensei\NProfession: Adventurer\NSex: Male\N\N\N{\fs14}LV          1\NHP          1\NMP          0\N\N{\fs10}Poison\N(Calmotin)
+Dialogue: 0,0:07:39.47,0:07:42.39,Italics,ANNETTE/ID,0000,0000,0000,,Not only is the screen bright red, \Nbut he's poisoned? After I detoxified him?
+Dialogue: 0,0:07:42.77,0:07:45.36,Italics,ANNETTE/ID,0000,0000,0000,,Wait, is he about to die?
+Dialogue: 0,0:07:45.92,0:07:49.84,Italics,ANNETTE/ID,0000,0000,0000,,That's impossible! \NThere's no way he's this weak.
+Dialogue: 0,0:07:49.84,0:07:51.32,Italics,ANNETTE/ID,0000,0000,0000,,There must be a reason for this.
+Dialogue: 0,0:07:52.53,0:07:57.61,Italics,ANNETTE/ID,0000,0000,0000,,Perhaps he has a special skill \Nor exceptional ability.
+Dialogue: 0,0:07:57.62,0:08:03.62,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1)\an8\pos(550,30)\c&H120805&}m 0 0 l 100 0 100 200 0 200
+Dialogue: 0,0:07:57.62,0:08:03.62,Menu-7-words-red,SIGN,0000,0000,0000,,{\pos(508,31)}Equipment\N{\fs11}Cigarettes\NMatches\NSedative\NFountain Pen\NNotebook\N{\fs14}Spells\N{\fs11}None\N{\fs14}Skills\N{\fs11}None\N{\fs14}Stats\N{\fs11}Attack: 1\NDefense: 1\NSpeed: 1\NMagic: 1
+Dialogue: 0,0:07:59.20,0:08:00.69,Italics,ANNETTE/ID,0000,0000,0000,,Nothing.
+Dialogue: 0,0:08:00.69,0:08:03.62,Italics,ANNETTE/ID,0000,0000,0000,,Impossible! I don't believe it!
+Dialogue: 0,0:08:05.28,0:08:07.08,Italics,ANNETTE/ID,0000,0000,0000,,He's so weak.
+Dialogue: 0,0:08:07.46,0:08:11.33,Italics,ANNETTE/ID,0000,0000,0000,,I've never seen such a weak Other Worlder.
+Dialogue: 0,0:08:14.73,0:08:17.53,Default,SENSEI,0000,0000,0000,,Well, I'm going to go now.
+Dialogue: 0,0:08:24.19,0:08:24.98,Default,ANNETTE,0000,0000,0000,,Wait!
+Dialogue: 0,0:08:27.19,0:08:30.36,Default,ANNETTE,0000,0000,0000,,Um, I'm terribly sorry.
+Dialogue: 0,0:08:30.36,0:08:36.36,Default,ANNETTE,0000,0000,0000,,You were right. You must've been \Nbrought to this world by mistake.
+Dialogue: 0,0:08:36.91,0:08:43.80,Default,ANNETTE,0000,0000,0000,,You neither have the ability to live in \Nthis world, nor are you fit to live here!
+Dialogue: 0,0:08:54.57,0:08:58.39,Default,SENSEI,0000,0000,0000,,Now that sounds like my life.
+Dialogue: 0,0:09:02.10,0:09:08.82,Default,SENSEI,0000,0000,0000,,I see I'm branded a failure \Nno matter what world I live in.
+Dialogue: 0,0:09:13.16,0:09:17.23,Default,ANNETTE,0000,0000,0000,,I'm sorry. It was all our world's mistake.
+Dialogue: 0,0:09:17.75,0:09:20.44,Default,ANNETTE,0000,0000,0000,,In any case, please stay here for a while.
+Dialogue: 0,0:09:21.44,0:09:23.97,Default,ANNETTE,0000,0000,0000,,In your current state, you're too weak.
+Dialogue: 0,0:09:23.97,0:09:27.13,Default,ANNETTE,0000,0000,0000,,You'd be killed by monsters \Nthe moment you stepped outside.
+Dialogue: 0,0:09:28.28,0:09:32.64,Default,SENSEI,0000,0000,0000,,Thank you, but don't worry about me.
+Dialogue: 0,0:09:33.74,0:09:38.27,Default,SENSEI,0000,0000,0000,,I'm just looking for a place to die.
+Dialogue: 0,0:09:41.77,0:09:42.99,Italics,ANNETTE/ID,0000,0000,0000,,This man…
+Dialogue: 0,0:09:46.77,0:09:48.75,Italics,ANNETTE,0000,0000,0000,,This man is different.
+Dialogue: 0,0:09:52.06,0:09:57.46,Italics,ANNETTE/ID,0000,0000,0000,,I was once proud to guide Other Worlders.
+Dialogue: 0,0:09:59.74,0:10:00.88,Default,OTHER WORLDER A,0000,0000,0000,,Where am I?
+Dialogue: 0,0:10:00.88,0:10:03.57,Default,ANNETTE,0000,0000,0000,,I've been waiting for you, adventurer.
+Dialogue: 0,0:10:04.12,0:10:06.50,Default,ANNETTE,0000,0000,0000,,Welcome to Zauberberg.
+Dialogue: 0,0:10:07.38,0:10:11.95,Italics,ANNETTE/ID,0000,0000,0000,,Meeting Other Worlders excited me.
+Dialogue: 0,0:10:13.76,0:10:14.74,Italics,ANNETTE/ID,0000,0000,0000,,But…
+Dialogue: 0,0:10:15.13,0:10:18.56,Default,OTHER WORLDER B,0000,0000,0000,,Good grief. First a corporate \Ndrone, now a hero?
+Dialogue: 0,0:10:17.80,0:10:23.22,Generic,SIGN,0000,0000,0000,,{\fad(1500,1)\pos(455,20)\c&H4DF1F4&\3c&H2656CE&\3a&H00&\1a&H00&}Pretentious!!
+Dialogue: 0,0:10:18.56,0:10:20.29,Default,OTHER WORLDER B,0000,0000,0000,,Give me a break.
+Dialogue: 0,0:10:20.29,0:10:23.22,Default,ANNETTE,0000,0000,0000,,Won't you please reconsider, hero?
+Dialogue: 0,0:10:23.96,0:10:25.18,Italics,ANNETTE/ID,0000,0000,0000,,At some point…
+Dialogue: 0,0:10:25.18,0:10:29.27,Default,OTHER WORLDER C,0000,0000,0000,,Huh? I easily pulled out \Nthe legendary sword.
+Dialogue: 0,0:10:28.23,0:10:31.61,Generic,SIGN,0000,0000,0000,,{\fad(1500,1)\c&H4DF1F4&\3c&H2656CE&\3a&H00&\1a&H00&\pos(162,29)}Arrogant!!
+Dialogue: 0,0:10:29.27,0:10:31.66,Default,ANNETTE,0000,0000,0000,,Wow, that's never happened before!
+Dialogue: 0,0:10:31.66,0:10:34.48,Flashback,ANNETTE,0000,0000,0000,,Impressive, hero! I had no idea!
+Dialogue: 0,0:10:34.48,0:10:38.48,Flashback,ANNETTE,0000,0000,0000,,Wow, you're great at this! Oh, I see!
+Dialogue: 0,0:10:39.49,0:10:41.72,Italics,ANNETTE/ID,0000,0000,0000,,I closed off my heart
+Dialogue: 0,0:10:41.72,0:10:45.82,Italics,ANNETTE/ID,0000,0000,0000,,and became a woman who simply \Nflattered heroes again and again.
+Dialogue: 0,0:10:47.02,0:10:48.30,Italics,ANNETTE/ID,0000,0000,0000,,At least, that's what I thought.
+Dialogue: 0,0:10:52.16,0:10:53.28,Default,ANNETTE,0000,0000,0000,,Wait!
+Dialogue: 0,0:10:54.61,0:10:58.18,Default,ANNETTE,0000,0000,0000,,At the very least, please take \Na profession before you go!
+Dialogue: 0,0:11:02.33,0:11:04.14,Default,SENSEI,0000,0000,0000,,A profession?
+Dialogue: 0,0:11:08.54,0:11:11.34,Default,SENSEI,0000,0000,0000,,I'm a born writer.
+Dialogue: 0,0:11:13.58,0:11:16.38,Default,SENSEI,0000,0000,0000,,Nothing more, nothing less.
+Dialogue: 0,0:11:18.09,0:11:23.65,Default,SENSEI,0000,0000,0000,,Goodbye, girl with the \Nbeautifully-shaped ears.
+Dialogue: 0,0:11:26.58,0:11:29.67,Italics,ANNETTE/ID,0000,0000,0000,,I understand now.
+Dialogue: 0,0:11:35.52,0:11:36.76,Italics,ANNETTE/ID,0000,0000,0000,,I…
+Dialogue: 0,0:11:39.62,0:11:43.93,Italics,ANNETTE/ID,0000,0000,0000,,I had been waiting for this man to arrive!
+Dialogue: 0,0:11:52.39,0:11:56.28,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:11:52.90,0:11:56.28,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}I Must Commit\NDouble-Suicide!
+Dialogue: 0,0:11:56.28,0:11:57.11,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}I Must Commit\NDouble-Suicide!
+Dialogue: 0,0:11:56.28,0:11:57.15,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:11:57.11,0:11:57.15,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 331 199 331 214 348 222 362 208 367 196 411 198 416 244 289 246)}I Must Commit\NDouble-Suicide!
+Dialogue: 0,0:11:57.15,0:11:57.19,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:11:57.15,0:11:57.19,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 316 196 321 229 362 239 376 212 367 196 411 198 416 244 289 246)}I Must Commit\NDouble-Suicide!
+Dialogue: 0,0:11:57.20,0:11:57.24,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:11:57.24,0:11:57.32,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:11:57.32,0:11:57.36,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:12:07.49,0:12:08.99,Default,SENSEI,0000,0000,0000,,Another world, huh?
+Dialogue: 0,0:12:09.71,0:12:15.74,Default,SENSEI,0000,0000,0000,,I can't read a lick of that, but I can tell \NI can't hope to find a single café here.
+Dialogue: 0,0:12:18.22,0:12:21.80,Italics-Top,SYSTEM VOICE,0000,0000,0000,,Landmark "Great Plains of Ersten" discovered.
+Dialogue: 0,0:12:23.25,0:12:25.77,Italics-Top,SYSTEM VOICE,0000,0000,0000,,Five experience points gained.
+Dialogue: 0,0:12:25.77,0:12:31.55,Default,SENSEI,0000,0000,0000,,I don't know who you are, but stop \Nspeaking directly into my mind.
+Dialogue: 0,0:12:31.55,0:12:33.99,Default,SENSEI,0000,0000,0000,,I suffer from migraines.
+Dialogue: 0,0:12:35.37,0:12:37.79,Italics-Top,SYSTEM VOICE,0000,0000,0000,,Adventurer rose to level 2.
+Dialogue: 0,0:12:40.39,0:12:41.73,Default,SENSEI,0000,0000,0000,,I think I'll die.
+Dialogue: 0,0:12:51.42,0:12:54.00,Default,TAMA,0000,0000,0000,,No! Release me!
+Dialogue: 0,0:12:54.50,0:12:56.83,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1)\pos(24,200)}m 0 0 l 192 0 192 24 0 24
+Dialogue: 1,0:12:54.50,0:12:56.83,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(50,204)}Death Tree has appeared.
+Dialogue: 0,0:12:57.38,0:12:59.51,Default,TAMA,0000,0000,0000,,You're an adventurer, aren't you?
+Dialogue: 0,0:12:59.51,0:13:01.76,Default,TAMA,0000,0000,0000,,Sorry, but could you help me?
+Dialogue: 0,0:13:01.76,0:13:05.46,Default,TAMA,0000,0000,0000,,Please! At this rate, I'll be killed!
+Dialogue: 0,0:13:07.42,0:13:09.58,Default,TAMA,0000,0000,0000,,No!
+Dialogue: 0,0:13:11.11,0:13:15.02,Italics,SENSEI/ID,0000,0000,0000,,I'm meeting a lot of people \Nwith oddly-shaped ears today.
+Dialogue: 0,0:13:16.16,0:13:21.82,Italics,SENSEI/ID,0000,0000,0000,,In any case, dying women \Ncertainly are beautiful.
+Dialogue: 0,0:13:22.58,0:13:24.15,Default,TAMA,0000,0000,0000,,Are you listening?!
+Dialogue: 0,0:13:24.15,0:13:27.38,Default,SENSEI,0000,0000,0000,,Could I write a novel based on you?
+Dialogue: 0,0:13:27.38,0:13:29.47,Default,TAMA,0000,0000,0000,,Huh?! What are you talking about?!
+Dialogue: 0,0:13:29.47,0:13:31.83,Default,TAMA,0000,0000,0000,,Just hurry up and save me!
+Dialogue: 0,0:13:32.14,0:13:32.87,Default,SENSEI,0000,0000,0000,,Hm?
+Dialogue: 0,0:13:33.93,0:13:35.79,Default,SENSEI,0000,0000,0000,,You want me to save you?
+Dialogue: 0,0:13:36.14,0:13:38.10,Default,SENSEI,0000,0000,0000,,Give me a moment.
+Dialogue: 0,0:13:45.79,0:13:47.53,Default,SENSEI,0000,0000,0000,,Alas, I cannot reach you.
+Dialogue: 0,0:13:47.53,0:13:50.40,Default,TAMA,0000,0000,0000,,Er, don't you have a sword \Nor spells or something?
+Dialogue: 0,0:13:56.59,0:13:57.78,Default,SENSEI,0000,0000,0000,,I can't breathe.
+Dialogue: 0,0:13:57.78,0:14:01.72,Default,TAMA,0000,0000,0000,,Oh, come on! What are you \Ndoing? You're useless!
+Dialogue: 0,0:14:01.72,0:14:04.58,Default,SENSEI,0000,0000,0000,,Well, nice to meet you.
+Dialogue: 0,0:14:04.58,0:14:07.52,Default,SENSEI,0000,0000,0000,,We don't have much longer to live, do we?
+Dialogue: 0,0:14:07.52,0:14:08.82,Default,TAMA,0000,0000,0000,,Yeah, because of you.
+Dialogue: 0,0:14:10.49,0:14:13.73,Default,TAMA,0000,0000,0000,,Death Trees have the Suction skill.
+Dialogue: 0,0:14:13.73,0:14:16.74,Default,TAMA,0000,0000,0000,,They steal the life force \Nfrom their captives.
+Dialogue: 0,0:14:18.39,0:14:21.95,Default,TAMA,0000,0000,0000,,In a few more minutes, we'll be dead.
+Dialogue: 0,0:14:24.66,0:14:26.70,Default,SENSEI,0000,0000,0000,,That's good news.
+Dialogue: 0,0:14:26.70,0:14:27.92,Default,TAMA,0000,0000,0000,,How is that good news?
+Dialogue: 0,0:14:28.28,0:14:31.59,Default,SENSEI,0000,0000,0000,,You're actually excited as well, aren't you?
+Dialogue: 0,0:14:32.79,0:14:34.41,Default,TAMA,0000,0000,0000,,Seriously, why?!
+Dialogue: 0,0:14:34.41,0:14:38.03,Default,SENSEI,0000,0000,0000,,I'm beginning to feel weak.
+Dialogue: 0,0:14:41.84,0:14:45.36,Default,SENSEI,0000,0000,0000,,Goodbye.
+Dialogue: 0,0:14:44.18,0:14:46.95,Default,TAMA,0000,0000,0000,,Hey! Don't give up, adventurer!
+Dialogue: 0,0:14:49.26,0:14:50.57,Default,TAMA,0000,0000,0000,,What? Seriously?
+Dialogue: 0,0:14:50.57,0:14:53.81,Default,TAMA,0000,0000,0000,,No way! Say something! Hey!
+Dialogue: 0,0:15:00.27,0:15:05.53,Default,TAMA,0000,0000,0000,,I never imagined I'd meet \Nsuch a confusing end.
+Dialogue: 0,0:15:20.11,0:15:22.47,Default,TAMA,0000,0000,0000,,What is this?
+Dialogue: 0,0:15:23.65,0:15:26.56,Default,SENSEI,0000,0000,0000,,I failed to die again.
+Dialogue: 0,0:15:26.56,0:15:29.82,Italics-Top,SYSTEM VOICE,0000,0000,0000,,300 damage inflicted by \Nadventurer's poison.
+Dialogue: 0,0:15:27.66,0:15:28.92,Italics,TAMA/ID,0000,0000,0000,,Poison?
+Dialogue: 0,0:15:29.82,0:15:32.08,Italics-Top,SYSTEM VOICE,0000,0000,0000,,Adventurer has defeated the Death Tree.
+Dialogue: 0,0:15:32.08,0:15:32.92,Italics,TAMA/ID,0000,0000,0000,,Seriously?
+Dialogue: 0,0:15:33.87,0:15:38.77,Italics,TAMA/ID,0000,0000,0000,,He made it kill itself by absorbing \Npoison instead of his life force?
+Dialogue: 0,0:15:40.14,0:15:42.68,Italics-Top,SYSTEM VOICE,0000,0000,0000,,Adventurer rose to level 3.
+Dialogue: 0,0:15:43.03,0:15:46.62,Italics,TAMA/ID,0000,0000,0000,,Does he inject himself with poison?
+Dialogue: 0,0:15:46.89,0:15:49.21,Default,TAMA,0000,0000,0000,,Wh-What's your deal?
+Dialogue: 0,0:15:49.21,0:15:52.38,Default,TAMA,0000,0000,0000,,You pretend to be weak, \Nbut you're actually pretty strong.
+Dialogue: 0,0:16:02.44,0:16:04.26,Default,SENSEI,0000,0000,0000,,This always happens.
+Dialogue: 0,0:16:04.75,0:16:10.32,Default,SENSEI,0000,0000,0000,,I'm the one who wished for death, \Nand yet I survived. That's all.
+Dialogue: 0,0:16:15.50,0:16:18.78,Default,SENSEI,0000,0000,0000,,Up until now, I've tried to die five times.
+Dialogue: 0,0:16:20.01,0:16:23.30,Default,SENSEI,0000,0000,0000,,It's never gone right once.
+Dialogue: 0,0:16:25.70,0:16:30.68,Default,TAMA,0000,0000,0000,,I-In any case, I don't know \Nwhy you're depressed,
+Dialogue: 0,0:16:31.41,0:16:34.13,Default,TAMA,0000,0000,0000,,but I'm glad I didn't die.
+Dialogue: 0,0:16:34.13,0:16:36.13,Default,TAMA,0000,0000,0000,,So, um…
+Dialogue: 0,0:16:37.76,0:16:39.00,Default,TAMA,0000,0000,0000,,Thank you.
+Dialogue: 0,0:16:42.55,0:16:45.32,Default,TAMA,0000,0000,0000,,I know! You should come to my place!
+Dialogue: 0,0:16:45.66,0:16:49.02,Default,TAMA,0000,0000,0000,,You did save my life. Let me thank you.
+Dialogue: 0,0:16:50.78,0:16:53.25,Default,TAMA,0000,0000,0000,,Come on, stand up. What's your name?
+Dialogue: 0,0:16:53.93,0:16:56.82,Default,SENSEI,0000,0000,0000,,People call me Sensei.
+Dialogue: 0,0:16:56.82,0:16:57.94,Default,TAMA,0000,0000,0000,,Okay, Sensei.
+Dialogue: 0,0:16:58.20,0:16:58.90,Default,TAMA,0000,0000,0000,,Let's go.
+Dialogue: 0,0:17:04.72,0:17:06.20,Default,SENSEI,0000,0000,0000,,Sacchan.
+Dialogue: 0,0:17:08.21,0:17:12.87,Flashback,SACCHAN,0000,0000,0000,,Let us go together, Sensei.
+Dialogue: 0,0:17:15.77,0:17:20.29,Default,SENSEI,0000,0000,0000,,Did you come to this world, too, Sacchan?
+Dialogue: 0,0:17:20.58,0:17:25.03,Default,TAMA,0000,0000,0000,,Hold on. My name isn't Sacchan.
+Dialogue: 0,0:17:25.03,0:17:27.28,Default,TAMA,0000,0000,0000,,Are you listening? Don't forget it.
+Dialogue: 0,0:17:27.28,0:17:28.47,Default,TAMA,0000,0000,0000,,My name is—
+Dialogue: 0,0:17:28.47,0:17:29.84,Default,SENSEI,0000,0000,0000,,Sacchan.
+Dialogue: 0,0:17:32.23,0:17:34.49,Default,TAMA,0000,0000,0000,,I said it's not Sacchan!
+Dialogue: 0,0:17:34.49,0:17:37.21,Default,TAMA,0000,0000,0000,,Hey, where do you think you're going?
+Dialogue: 0,0:17:37.21,0:17:39.65,Default,TAMA,0000,0000,0000,,Are you listening? My name is—
+Dialogue: 0,0:17:39.65,0:17:41.06,Default,SENSEI,0000,0000,0000,,Sacchan.
+Dialogue: 0,0:17:41.06,0:17:43.26,Default,TAMA,0000,0000,0000,,Hey!
+Dialogue: 0,0:17:47.11,0:17:53.00,Italics,SENSEI/ID,0000,0000,0000,,I just found a reason to live \Nin this whimsical other world.
+Dialogue: 0,0:18:02.58,0:18:06.93,Italics,SENSEI/ID,0000,0000,0000,,I'll find you wherever \Nyou are in this world.
+Dialogue: 0,0:18:11.42,0:18:12.67,Italics,SENSEI/ID,0000,0000,0000,,And then…
+Dialogue: 0,0:18:15.09,0:18:17.43,Italics,SENSEI/ID,0000,0000,0000,,We'll commit double-suicide together.
+Dialogue: 0,0:19:51.37,0:19:54.63,Default,ANNETTE,0000,0000,0000,,O gods of Zauberberg.
+Dialogue: 0,0:19:55.07,0:19:58.09,Default,ANNETTE,0000,0000,0000,,Please protect that adventurer.
+Dialogue: 0,0:19:58.58,0:20:03.21,Default,ANNETTE,0000,0000,0000,,And please let us meet again someday.
+Dialogue: 0,0:20:09.81,0:20:12.18,Default,ANNETTE,0000,0000,0000,,A-Adventurer?!
+Dialogue: 0,0:20:12.70,0:20:13.79,Default,SENSEI,0000,0000,0000,,Hello.
+Dialogue: 0,0:20:15.78,0:20:19.39,Default,ANNETTE,0000,0000,0000,,Ah, you've returned!
+Dialogue: 0,0:20:20.65,0:20:23.40,Default,TAMA,0000,0000,0000,,Sensei, why did we come here?
+Dialogue: 0,0:20:25.25,0:20:27.58,Default,TAMA,0000,0000,0000,,Let's go.
+Dialogue: 0,0:20:28.17,0:20:31.03,Italics,ANNETTE/ID,0000,0000,0000,,Who is that woman?
+Dialogue: 0,0:20:31.73,0:20:34.82,Default,SENSEI,0000,0000,0000,,I actually have a question for you.
+Dialogue: 0,0:20:34.82,0:20:35.55,Default,ANNETTE,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:37.47,0:20:39.39,Default,ANNETTE,0000,0000,0000,,Y-Yes, of course. Ask me anything.
+Dialogue: 0,0:20:40.30,0:20:43.77,Default,SENSEI,0000,0000,0000,,I'm looking for a woman named Sacchan.
+Dialogue: 0,0:20:43.77,0:20:45.60,Default,SENSEI,0000,0000,0000,,Any idea where she might be?
+Dialogue: 0,0:20:45.60,0:20:49.80,Default,ANNETTE,0000,0000,0000,,What?!
+Dialogue: 0,0:20:46.45,0:20:48.87,Italics,ANNETTE/ID,0000,0000,0000,,Yet another woman?!
+Dialogue: 0,0:20:52.82,0:20:54.77,Default,SENSEI,0000,0000,0000,,I have absolutely no leads.
+Dialogue: 0,0:20:55.82,0:20:58.88,Default,TAMA,0000,0000,0000,,Come on, cheer up, Sensei.
+Dialogue: 0,0:20:58.88,0:21:01.73,Default,TAMA,0000,0000,0000,,It's okay. I'm sure she's out there somewhere.
+Dialogue: 0,0:21:02.48,0:21:04.45,Default,SENSEI,0000,0000,0000,,What large clouds.
+Dialogue: 0,0:21:04.86,0:21:07.25,Default,TAMA,0000,0000,0000,,We've still got a ways to go to my place,
+Dialogue: 0,0:21:07.25,0:21:10.77,Default,TAMA,0000,0000,0000,,so let's stop by the castle town of Roth.
+Dialogue: 0,0:21:10.77,0:21:12.13,Default,TAMA,0000,0000,0000,,Come on, let's go.
+Dialogue: 0,0:21:14.19,0:21:17.83,Default-Top,ANNETTE,0000,0000,0000,,Holding a man's hand in public?
+Dialogue: 0,0:21:17.83,0:21:20.26,Default-Top,ANNETTE,0000,0000,0000,,How dare you be so shameless?
+Dialogue: 0,0:21:20.26,0:21:21.96,Default,TAMA,0000,0000,0000,,Hey, that hurt!
+Dialogue: 0,0:21:21.96,0:21:24.57,Default,TAMA,0000,0000,0000,,Why did you come with us, anyway?!
+Dialogue: 0,0:21:24.57,0:21:26.66,Default,ANNETTE,0000,0000,0000,,B-Because…
+Dialogue: 0,0:21:30.00,0:21:31.56,Default-Top,TAMA,0000,0000,0000,,Oh, I see.
+Dialogue: 0,0:21:32.04,0:21:35.35,Default-Top,TAMA,0000,0000,0000,,You're in love with Sensei, aren't you?
+Dialogue: 0,0:21:36.38,0:21:39.85,Default,ANNETTE,0000,0000,0000,,M-My motives are not so impure!
+Dialogue: 0,0:21:40.18,0:21:45.07,Default,ANNETTE,0000,0000,0000,,As a clergy person, I have a responsibility \Nto protect this weak Other Worlder.
+Dialogue: 0,0:21:45.07,0:21:47.94,Default,TAMA,0000,0000,0000,,What? Sensei's an Other Worlder?
+Dialogue: 0,0:21:47.94,0:21:51.57,Default-Top,TAMA,0000,0000,0000,,No wonder he's so strong.
+Dialogue: 0,0:21:51.57,0:21:52.42,Default-Top,ANNETTE,0000,0000,0000,,Strong?
+Dialogue: 0,0:21:52.72,0:21:55.45,Default,ANNETTE,0000,0000,0000,,Liar. He isn't strong.
+Dialogue: 0,0:21:55.45,0:21:58.17,Default,ANNETTE,0000,0000,0000,,That's why I have to stay with him.
+Dialogue: 0,0:21:58.17,0:21:59.63,Default,TAMA,0000,0000,0000,,You're wrong.
+Dialogue: 0,0:21:59.98,0:22:05.33,Default-Top,TAMA,0000,0000,0000,,Sensei killed a Death Tree with a \Nsingle attack and saved my life.
+Dialogue: 0,0:22:06.88,0:22:09.35,Default,ANNETTE,0000,0000,0000,,Saved your life?
+Dialogue: 0,0:22:09.75,0:22:12.75,Default,ANNETTE,0000,0000,0000,,You've already grown that close?
+Dialogue: 0,0:22:13.71,0:22:17.16,Default,ANNETTE,0000,0000,0000,,You little thieving cat.
+Dialogue: 0,0:22:17.16,0:22:18.95,Default,TAMA,0000,0000,0000,,You're a real pain, aren't you?
+Dialogue: 0,0:22:20.09,0:22:21.59,Default,SENSEI,0000,0000,0000,,Ah.
+Dialogue: 0,0:22:22.52,0:22:25.45,Default,SENSEI,0000,0000,0000,,I've found something delightful.
+Dialogue: 0,0:22:25.45,0:22:28.62,Default,SENSEI,0000,0000,0000,,I've been feeling so dizzy \Nsince I arrived in this world.
+Dialogue: 0,0:22:29.54,0:22:31.27,Default,SENSEI,0000,0000,0000,,I'm going to sleep for a while.
+Dialogue: 0,0:22:31.27,0:22:33.67,Default,SENSEI,0000,0000,0000,,Wake me once we're in town.
+Dialogue: 0,0:22:36.10,0:22:38.59,Default,SENSEI,0000,0000,0000,,What a comfortable bed.
+Dialogue: 0,0:22:38.59,0:22:40.78,Default,TAMA,0000,0000,0000,,I'm amazed you can sleep in there.
+Dialogue: 0,0:22:41.12,0:22:44.63,Default,SENSEI,0000,0000,0000,,Goodnight, Annette-kun and Tama.
+Dialogue: 0,0:22:44.63,0:22:48.33,Default,TAMA,0000,0000,0000,,Who are you calling Tama?! My name is—
+Dialogue: 0,0:22:52.66,0:22:56.06,Default,ANNETTE,0000,0000,0000,,He called me by the right name.
+Dialogue: 0,0:23:03.38,0:23:04.93,Default,ANNETTE,0000,0000,0000,,Now, let's go.
+Dialogue: 0,0:23:04.93,0:23:06.79,Default,TAMA,0000,0000,0000,,You're a clergy person, right?
+Dialogue: 0,0:23:06.79,0:23:08.79,Default,TAMA,0000,0000,0000,,Should you be doing any of this?
+
+ 
